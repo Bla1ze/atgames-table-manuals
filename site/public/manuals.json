@@ -806,6 +806,20 @@
   ]
  },
  {
+  "slug": "zaccaria-winter-sports-deluxe",
+  "title": "Winter Sports Deluxe",
+  "group": "Magic Pixel",
+  "kind": "Deluxe",
+  "description": "Winter Sports Deluxe is a modernized version of the original Winter Sports table, bringing the excitement of alpine competition and snowy adventures to life with upgraded visuals and modern pinball features.",
+  "themes": [
+   "zaccaria"
+  ],
+  "file": "zaccaria-winter-sports-deluxe-user-manual.pdf",
+  "cover": "covers/zaccaria-winter-sports-deluxe.webp",
+  "pages": 6,
+  "bytes": 44422864
+ },
+ {
   "slug": "zaccaria-woods-queen-em",
   "title": "Wood's Queen EM+",
   "group": "Magic Pixel",
