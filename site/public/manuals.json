@@ -1,17 +1,5 @@
 [
  {
-  "slug": "atgames-natural-history-pinball-pack",
-  "title": "Atgames Natural History Pinball Pack",
-  "group": "Pack",
-  "kind": null,
-  "description": "",
-  "themes": [],
-  "file": "AtGames_Natural_History_Pinball_Pack_User_Manual.pdf",
-  "cover": "covers/atgames-natural-history-pinball-pack.webp",
-  "pages": 24,
-  "bytes": 718342
- },
- {
   "slug": "baby-shark",
   "title": "Baby Shark",
   "group": "Licensed",
@@ -368,6 +356,29 @@
    "sci-fi",
    "zaccaria"
   ]
+ },
+ {
+  "slug": "atgames-natural-history-pinball-pack",
+  "title": "Natural History Pinball Pack",
+  "group": "Pack",
+  "kind": null,
+  "description": "The first Natural History pack, with Dinosaur Dynasty, The Last Ice Age, Amazonia and Exoplanets.",
+  "themes": [
+   "nature",
+   "dinosaurs",
+   "ice age",
+   "amazon",
+   "rainforest",
+   "jungle",
+   "space",
+   "planets",
+   "science",
+   "history"
+  ],
+  "file": "AtGames_Natural_History_Pinball_Pack_User_Manual.pdf",
+  "cover": "covers/atgames-natural-history-pinball-pack.webp",
+  "pages": 24,
+  "bytes": 718342
  },
  {
   "slug": "atgames-natural-history-2",
