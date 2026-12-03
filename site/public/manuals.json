@@ -1,5 +1,17 @@
 [
  {
+  "slug": "atgames-natural-history-pinball-pack",
+  "title": "Atgames Natural History Pinball Pack",
+  "group": "Pack",
+  "kind": null,
+  "description": "",
+  "themes": [],
+  "file": "AtGames_Natural_History_Pinball_Pack_User_Manual.pdf",
+  "cover": "covers/atgames-natural-history-pinball-pack.webp",
+  "pages": 24,
+  "bytes": 718342
+ },
+ {
   "slug": "baby-shark",
   "title": "Baby Shark",
   "group": "Licensed",
