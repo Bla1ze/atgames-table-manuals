@@ -673,8 +673,16 @@
   "title": "Sunken Galleon",
   "group": "Original",
   "kind": null,
-  "description": "YOU ARE A MEMBER OF THE EXPEDITION SEARCHING FOR THE “HOLY GRAIL OF SHIPWRECKS” : THE SAN JOSÉ GALLEON, WHICH SANK OFF THE COAST OF COLOMBIA IN 1708.",
-  "themes": [],
+  "description": "Lead the expedition to find the San José, the “holy grail of shipwrecks” that sank off the coast of Colombia in 1708.",
+  "themes": [
+   "ocean",
+   "sea",
+   "underwater",
+   "shipwreck",
+   "treasure",
+   "galleon",
+   "history"
+  ],
   "file": "sunken-galleon-user-guide.pdf",
   "cover": "covers/sunken-galleon-user-guide.webp",
   "pages": 5,
