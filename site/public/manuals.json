@@ -110,6 +110,20 @@
   ]
  },
  {
+  "slug": "zaccaria-devil-riders-deluxe",
+  "title": "Devil Riders Deluxe",
+  "group": "Magic Pixel",
+  "kind": "Deluxe",
+  "description": "Devil Riders Deluxe is a modernized version of the original Devil Riders table, bringing the thrill of high-speed motocross and daring stunt riding to a fast-paced pinball experience.",
+  "themes": [
+   "zaccaria"
+  ],
+  "file": "zaccaria-devil-riders-deluxe-user-manual.pdf",
+  "cover": "covers/zaccaria-devil-riders-deluxe.webp",
+  "pages": 7,
+  "bytes": 30070006
+ },
+ {
   "slug": "dinosaur-dynasty-3-sky-titans",
   "title": "Dinosaur Dynasty 3: Sky Titans",
   "group": "Original",
